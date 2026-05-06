@@ -1,0 +1,45 @@
+<svg width="1400" height="2000" viewBox="0 0 1400 2000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="2000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9e4d0"/>
+      <stop offset="0.45" stop-color="#f8f6ef"/>
+      <stop offset="1" stop-color="#b9c9ad"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 750) rotate(90) scale(650 520)">
+      <stop stop-color="#fffaf0" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#fffaf0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="28" stdDeviation="28" flood-color="#59634f" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="2000" fill="url(#bg)"/>
+  <circle cx="700" cy="760" r="610" fill="url(#halo)"/>
+  <path d="M0 1600C216 1458 350 1533 540 1455C780 1356 886 1165 1400 1285V2000H0V1600Z" fill="#eef2e8" fill-opacity="0.72"/>
+  <g opacity="0.35" stroke="#bd9f5c" stroke-width="3">
+    <path d="M170 480C272 390 382 365 520 410"/>
+    <path d="M913 355C1046 325 1157 368 1234 462"/>
+    <path d="M180 1260C307 1165 484 1152 610 1216"/>
+  </g>
+  <g filter="url(#shadow)">
+    <ellipse cx="559" cy="853" rx="145" ry="178" fill="#314136"/>
+    <circle cx="559" cy="685" r="102" fill="#f3d9c8"/>
+    <path d="M449 700C469 581 559 516 665 625C628 593 575 592 544 627C514 660 492 673 449 700Z" fill="#26332a"/>
+    <path d="M397 1030C421 914 477 836 559 836C641 836 699 914 722 1030L770 1385H346L397 1030Z" fill="#fffaf2"/>
+    <path d="M423 1008C474 1111 646 1112 695 1007L733 1385H386L423 1008Z" fill="#dfe8d8"/>
+    <ellipse cx="830" cy="860" rx="135" ry="170" fill="#28372e"/>
+    <circle cx="830" cy="694" r="98" fill="#edcdb9"/>
+    <path d="M735 711C746 598 835 532 933 627C902 599 849 596 820 629C791 662 769 682 735 711Z" fill="#202b24"/>
+    <path d="M670 1035C695 915 748 837 829 837C912 837 966 915 991 1035L1048 1385H612L670 1035Z" fill="#f5f0e8"/>
+    <path d="M705 986L828 885L952 986L1000 1385H658L705 986Z" fill="#405746"/>
+    <path d="M766 946H892" stroke="#c9aa63" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g opacity="0.75">
+    <circle cx="296" cy="330" r="10" fill="#c9aa63"/>
+    <circle cx="1116" cy="610" r="8" fill="#c9aa63"/>
+    <circle cx="1062" cy="285" r="6" fill="#c9aa63"/>
+    <circle cx="241" cy="1015" r="7" fill="#c9aa63"/>
+  </g>
+  <text x="700" y="1700" text-anchor="middle" fill="#62745d" font-family="Georgia, serif" font-size="56" letter-spacing="6">PLACEHOLDER FOTO</text>
+  <text x="700" y="1772" text-anchor="middle" fill="#8a966f" font-family="Arial, sans-serif" font-size="30">Ganti file assets/couple-placeholder.svg dengan foto pengantin</text>
+</svg>
